@@ -1,0 +1,16 @@
+node_modules
+.git
+.gitignore
+README.md
+DEPLOYMENT.md
+.env
+.DS_Store
+dist
+build
+npm-debug.log
+yarn-error.log
+.next
+.vercel
+migrations
+.vscode
+.idea
