@@ -1,0 +1,39 @@
+Design a complete Room-Based Online Collaborative Code Editor platform with a highly techy, professional, modern UI/UX.
+The system must allow users to create a room and generate a unique 6-digit or alphanumeric room code. Participants can join only using this room code. The creator becomes the Host with controls like start/end room, manage permissions, enable/disable editing, mute/unmute participants during audio calls, lock/unlock the room, and manage AI settings.
+Inside each room, build a multi-language code editor supporting C, C++, Java, Python, JavaScript, SQL, PHP, Go, Rust, Dart, and Shell. Implement real-time collaborative editing with shared cursors, color-coded participants, instant updates, highlighted edits, version history, and auto-sync using CRDT/OT technology.
+Add an integrated side chat panel for text messages, code snippet sharing, reactions, and system alerts like 'User joined the room'. Include a built-in WebRTC-powered group audio call interface with low latency, noise suppression, participant tiles, and host controls.
+Build an AI Assistant panel capable of explaining selected code, fixing bugs, refactoring logic, generating functions, converting code across languages, predicting time and space complexity, and suggesting optimizations for algorithm efficiency and memory usage.
+The code execution environment must use isolated, secure sandbox containers for each language. After running code, show output, errors, execution time, memory usage, theoretical time complexity, theoretical space complexity, and AI-generated improvement suggestions such as optimized loops, better algorithms, data structures, and cleaner coding practices.
+Add auto-save to all rooms, with options for temporary or permanent rooms. Allow exporting code files, chat logs, AI suggestions, complexity reports, and full project snapshots.
+Create a dashboard showing all joined rooms, recent room codes, saved projects, AI improvement history, performance analytics, run statistics, and coding progress.
+
+UI/UX Design Requirements
+
+Use a techy, professional, modern interface with the following guidelines:
+
+A polished dark theme for the entire editor, similar to VS Code/Monaco.
+
+Neon-accent colors (electric blue, cyan, purple) for highlights, borders, active states, and participant cursors.
+
+Glassmorphism panels for chat, AI assistant, and audio call overlays.
+
+Smooth micro-animations for cursor movement, typing feedback, panel transitions, and run results.
+
+Minimal, futuristic typography (e.g., Inter, JetBrains Mono, or SF Pro).
+
+Clean, grid-based layout with strong hierarchy and intuitive spacing.
+
+A developer-focused environment with clear, sharp UI elements and professional aesthetics.
+
+Room layout: Left – file explorer; Center – code editor; Right – chat + AI assistant toggle; Bottom – execution output + complexity analysis.
+
+Audio call UI: circular user tiles, animated equalizer rings, mute/unmute indicators.
+
+Dashboard UI: analytics charts, recent rooms list, project cards, complexity trends, coding performance metrics.
+
+Use futuristic icons, soft glows, and high-contrast UI to emphasize a premium developer collaboration experience.
+
+Design the entire user flow including:
+Create Room → Join Room → Host Dashboard → Room Editor → Chat Panel → Audio Call Interface → AI Assistant Panel → Code Execution Output → Complexity Analysis → Improvement Suggestions → Project Export.
+
+Make the final design feel like a polished next-gen developer collaboration platform combining VS Code, Google Meet, and AI coding copilots.
